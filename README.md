@@ -225,3 +225,9 @@ Before running the experiments, please setup a VM cluster including a master VM 
     bin/topo_setup_test -o link-measure -P 10000 -Q 1250 -S 9 -N cctr -l ntlbr -s server_config.json
     ```
     the results will be written in infra/tmp/link-measure_log.txt.
+
+## License
+
+The original SplitNN code on this branch is licensed under the [MIT License](LICENSE).
+
+This grant does not cover the contents of `driver/data/` (including CAIDA data and derived topology files), `driver/GKlib_Makefile`, or other third-party materials and dependencies. Those materials remain subject to their own terms. For the CAIDA data, see the [dataset notice](driver/data/README.txt) and [CAIDA's Acceptable Use Agreement](https://www.caida.org/about/legal/aua/public_aua/).
